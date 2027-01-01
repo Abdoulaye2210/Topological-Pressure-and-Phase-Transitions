@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite the paper, and this repository if you use the programs or the data."
+title: "Topological pressure and phase transitions: programs and data"
+type: software
+version: 1.0.0
+date-released: 2026-12-31
+authors:
+  - family-names: Thiam
+    given-names: Abdoulaye
+    affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+    email: athiam@allenuniversity.edu
+    orcid: "https://orcid.org/0009-0009-0731-0718"
+repository-code: "https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions"
+license: MIT
+keywords:
+  - "topological pressure"
+  - "Legendre-Fenchel duality"
+  - "equilibrium states"
+  - "variational principle"
+  - "phase transitions"
+  - "strict convexity"
+  - "countable Markov shifts"
+preferred-citation:
+  type: article
+  title: "The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems"
+  authors:
+    - family-names: Thiam
+      given-names: Abdoulaye
+      affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC, USA"
+      email: athiam@allenuniversity.edu
+      orcid: "https://orcid.org/0009-0009-0731-0718"
+  year: 2026
+  status: preprint
+  url: "https://arxiv.org/abs/2604.17531"
