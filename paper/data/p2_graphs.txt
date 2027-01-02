@@ -1,0 +1,31 @@
+ok   ray (1, 1): the maximum is attained at the vertices (0, 1)
+ok   ray (0, -1): the maximum is attained at the vertices (0, 2)
+ok   ray (-1, 0): the maximum is attained at the vertices (1, 2)
+ok   fig:zero_temperature: pressure   61 points
+ok   fig:zero_temperature: entropy   61 points
+ok   both curves start at log 3, decrease and tend to log 2
+ok   fig:renewal: s3   42 points
+ok   fig:renewal: s2   42 points
+ok   slope at 0+ for s = 3: zeta(3)/zeta(2) = 0.7307   0.73076
+ok   difference quotients for s = 3 and for s = 2   0.7321, 0.7308, 0.7308, 0.2075, 0.1110, 0.0575
+ok   e^t sum f_n e^(-pn) = 1
+ok   the matrix of the first 60 states
+ok   fig:remainder_quotients: golden   49 points
+ok   fig:remainder_quotients: bernoulli   49 points
+ok   fig:remainder_quotients: ising   49 points
+ok   limits as s -> 0: 0.0447, 0.105, 3.69
+ok   s R/s^2 -> t_+ - mean as s -> infinity: 0.2764, 0.3, 1
+ok   b_* = 0.5025 and the exponent 0.01188   0.502496, 0.0118800
+ok   n = 50: the measures of the words add up to 1
+ok   n = 1000: the measures of the words add up to 1
+ok   0.01373 for n = 1000 and 0.01218 for n = 10000   0.013732, 0.012177
+ok   fig:chernoff: d0   81 points
+ok   fig:chernoff: d1   81 points
+ok   fig:chernoff: gap   81 points
+ok   fig:chernoff: tests   9 points
+ok   fig:posterior: n100   71 points
+ok   fig:posterior: n400   81 points
+ok   fig:posterior: n1600   81 points
+ok   n, mode, maximum of the density, maximum of the normal density   [(100, np.float64(-0.058), np.float64(1.17), 1.19), (400, np.float64(-0.017), np.float64(2.38), 2.39), (1600, np.float64(0.001), np.float64(4.77), 4.77)]
+ok   11 constants typed into the drawings
+all checks passed (5 figures, 838 points)

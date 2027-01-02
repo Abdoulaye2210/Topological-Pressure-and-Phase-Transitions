@@ -1,0 +1,27 @@
+1. Table 2
+  golden mean  constants 1.01e+33 1.34e+12; times norm^2 4.02e+33 5.36e+12; osc^2/8 0.06545; exact 0.04472
+  Bernoulli    constants 3.17e+33 1.74e+12; times norm^2 1.27e+34 6.97e+12; osc^2/8 0.125; exact 0.105
+  Ising type   constants 4.96e+41 2.17e+15; times norm^2 4.47e+42 1.95e+16; osc^2/8 8.797; exact 3.695
+2. The remainder as a relative entropy
+  200 random cases: difference below 1e-9
+3. Theorem 9.4 for the golden mean shift, phi = 0, psi = 1_[0]
+  d(0) = 0.6942, c_0 = 9.12e-17, bound with exact data 0.00612, exact 0.08944
+4. Renewal shift, f_n proportional to n^(-1-1/alpha)
+  alpha = 0.5: difference quotients ['0.76866', '0.73773', '0.73182'], derivative from the right 0.73076
+  alpha = 2.0: difference quotients ['0.052244', '0.0054095', '0.00054286'], derivative from the right 0
+5. Table 3
+  tau 0.50  n   100  exact 0.142  bound 0.764  normal 0.135
+  tau 0.50  n  1000  exact 3.45e-06  bound 4.71e-05  normal 2.26e-06
+  tau 0.50  n 10000  exact 4.7e-47  bound 1.75e-45  normal 1.48e-50
+  tau 0.25  n  1000  exact 0.0174  bound 0.133  normal 0.0181
+  tau 0.25  n 10000  exact 1.26e-13  bound 2.48e-12  normal 7.62e-14
+5b. Proposition 10.1(d): tests between the parameters 0 and 1 of the golden mean shift
+  b_* = 0.502496, exponent 0.01187995 = 0.01187995
+  n    10  total mass 1.000000000000  -log(eps_n)/n = 0.046878  -log(eps_n)/n - exponent = 0.034998
+  n   100  total mass 1.000000000000  -log(eps_n)/n = 0.020824  -log(eps_n)/n - exponent = 0.008944
+  n  1000  total mass 1.000000000000  -log(eps_n)/n = 0.013732  -log(eps_n)/n - exponent = 0.001852
+  n 10000  total mass 0.999999999999  -log(eps_n)/n = 0.012177  -log(eps_n)/n - exponent = 0.000297
+6. Example 10.6
+  mean costs 0.3636 0.4216; crossing at 0.1302; values at 0.2: 0.4855 0.4523
+  worst case: failure probability 0.1833, mean cost 0.6196, relative entropy 0.0268
+all checks passed
