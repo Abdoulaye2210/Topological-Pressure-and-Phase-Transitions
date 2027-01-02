@@ -4,11 +4,11 @@ The paper with its programs, data, tables and figures
 
 > Abdoulaye Thiam, **The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems**, preprint, January 2027. Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
 >
-> **[Open the paper (PDF, 107 pages)](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf)**
+> **[Open the paper (PDF, 106 pages)](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf)**
 
 | | |
 |:---|:---|
-| **Comments** | 107 pages, 14 figures, 3 tables. Part II of a six-part series. This version of January 2027 is newer than the versions on arXiv |
+| **Comments** | 106 pages, 14 figures, 3 tables. Part II of a six-part series. This version of January 2027 is newer than the versions on arXiv |
 | **Key words and phrases** | topological pressure, Legendre-Fenchel duality, equilibrium states, variational principle, phase transitions, strict convexity, countable Markov shifts |
 | **Subjects** | Dynamical Systems (math.DS); Functional Analysis (math.FA); Mathematical Physics (math-ph) |
 | **MSC classes** | 37D35, 82B05, 52A41, 37A35, 46A22 |
@@ -108,7 +108,7 @@ The coefficient of s² in the remainder P(φ + sψ) - P(φ) - s∫ψ dμ as s �
 
 | File | Contents |
 |---|---|
-| [`paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf`](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | The paper, version of January 2027, 107 pages |
+| [`paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf`](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | The paper, version of January 2027, 106 pages |
 | [`paper/figures/`](paper/figures/) | The 14 figures and the 3 tables of the paper as pictures |
 | [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
 | [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
