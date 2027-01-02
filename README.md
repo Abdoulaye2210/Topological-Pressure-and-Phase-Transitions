@@ -1,8 +1,21 @@
 # Topological pressure and phase transitions
 
-Programs, data and figures for the paper
+The paper with its programs, data, tables and figures
 
-> Abdoulaye Thiam, **The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems**, preprint, 2026. Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. A first version is [arXiv:2604.17531](https://arxiv.org/abs/2604.17531).
+> Abdoulaye Thiam, **The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems**, preprint, January 2027. Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+>
+> **[Open the paper (PDF, 107 pages)](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf)**
+
+| | |
+|:---|:---|
+| **Comments** | 107 pages, 14 figures, 3 tables. Part II of a six-part series. This version of January 2027 is newer than the versions on arXiv |
+| **Key words and phrases** | topological pressure, Legendre-Fenchel duality, equilibrium states, variational principle, phase transitions, strict convexity, countable Markov shifts |
+| **Subjects** | Dynamical Systems (math.DS); Functional Analysis (math.FA); Mathematical Physics (math-ph) |
+| **MSC classes** | 37D35, 82B05, 52A41, 37A35, 46A22 |
+| **Cite as** | [arXiv:2604.17531](https://arxiv.org/abs/2604.17531) [math.DS] |
+| **DOI** | [10.48550/arXiv.2604.17531](https://doi.org/10.48550/arXiv.2604.17531) |
+| **ResearchGate** | [researchgate.net/publication/404203458](https://www.researchgate.net/publication/404203458) |
+| **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
@@ -11,9 +24,6 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 ## Abstract of the paper
 
 We study the pressure of a continuous map of a compact metric space with finite topological entropy as a convex function of the potential. By the variational principle it is the Legendre-Fenchel transform of the negative entropy. From this identity we derive the classical theory: the conjugate of the pressure is the negative of the upper semicontinuous envelope of the entropy, the tangent functionals are invariant measures which include the equilibrium states, and first-order phase transitions are the points of non-differentiability. We then make the theory quantitative. If the entropy map is upper semicontinuous, the distance in the uniform norm from a potential to the potentials with prescribed ergodic equilibrium states is one half of the largest free energy defect of these measures. For Hölder potentials on mixing subshifts of finite type the remainder of the linear approximation of the pressure is a relative entropy, which we bound for perturbations of every size, and the second derivative of the pressure, the asymptotic variance, is bounded below by a power of the distance to the functions cohomologous to constants, with the best exponent for every potential. Hence potentials with close equilibrium states are almost cohomologous modulo constants. For countable Markov shifts we compute the conjugate of the Gurevich pressure and show that one of its tangent functionals is a measure exactly when the potential is positive recurrent. We also prove a universal variational principle for convex, monotone functionals which commute with adding constants and are invariant under adding coboundaries; it contains the classical, subadditive and relative ones. The results are applied to the estimation of a potential from one orbit and to risk-sensitive control. The constants are closed formulas, uniform on bounded sets of potentials, but far from sharp. This is Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
-
-**Key words:** topological pressure, Legendre-Fenchel duality, equilibrium states, variational principle, phase transitions, strict convexity, countable Markov shifts.  
-**MSC 2020:** 37D35, 82B05, 52A41, 37A35, 46A22.
 
 ## What is computed here
 
@@ -98,6 +108,10 @@ The coefficient of s² in the remainder P(φ + sψ) - P(φ) - s∫ψ dμ as s �
 
 | File | Contents |
 |---|---|
+| [`paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf`](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | The paper, version of January 2027, 107 pages |
+| [`paper/figures/`](paper/figures/) | The 14 figures and the 3 tables of the paper as pictures |
+| [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
+| [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
 | `pressure.py` | All computations: closed formulas for the golden mean shift, phase transitions, exact error probabilities, posterior densities, risk-sensitive costs |
 | `make_data.py` | Writes the tables of `data/` |
 | `figures.py` | Draws the figures of `figures/` |
@@ -127,14 +141,14 @@ python check_tables.py        # compares with the tables of the paper
 
 ## The six Parts
 
-| Part | Title | Programs and data |
-|---|---|---|
-| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
-| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | this repository |
-| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
-| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [SRB-Measures-and-Transfer-Operators](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators) |
-| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
-| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
+| Part | Title | Paper | Programs and data |
+|---|---|---|---|
+| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants/blob/main/paper/Thiam_2027_Part_I_Gibbs_Measures_on_Subshifts_of_Finite_Type.pdf) | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
+| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [PDF](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | this repository |
+| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions/blob/main/paper/Thiam_2027_Part_III_Shadowing_Markov_Partitions_and_Coding_of_Axiom_A_Diffeomorphisms.pdf) | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
+| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [PDF](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators/blob/main/paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf) | [SRB-Measures-and-Transfer-Operators](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators) |
+| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [PDF](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms/blob/main/paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
+| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [PDF](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems/blob/main/paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) | [Multifractal-Analysis-and-Fluctuation-Theorems](https://github.com/Abdoulaye2210/Multifractal-Analysis-and-Fluctuation-Theorems) |
 
 ## Citation
 
@@ -143,10 +157,11 @@ python check_tables.py        # compares with the tables of the paper
   author = {Abdoulaye Thiam},
   title  = {The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems},
   year   = {2026},
-  note   = {Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint},
+  note   = {Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  doi    = {10.48550/arXiv.2604.17531},
   eprint = {2604.17531},
   archivePrefix = {arXiv}
 }
 ```
 
-© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+© 2026 Abdoulaye Thiam. The paper, the programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
