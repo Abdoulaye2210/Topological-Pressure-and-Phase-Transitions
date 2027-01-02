@@ -19,7 +19,9 @@ The paper with its programs, data, tables and figures
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
-<p align="center"><img src="figures/three_phases.png" width="860" alt="Coexistence of three phases, the pressure as three planes, and the set of equilibrium states"></p>
+<p align="center"><img src="figures/three_phases.png" width="900" alt="Coexistence of three phases, the pressure as three planes, and the set of equilibrium states"></p>
+
+**Figure 4.** Three phases. (a) The plane of the parameters $`(t_{1}, t_{2})`$: one equilibrium state in each open sector, two ergodic ones on each ray, three at the origin. (b) The graph of the pressure $`\log\,2 + \max(t_{1}, t_{2}, 0)`$ above this plane. (c) The set of all equilibrium states at the origin is a triangle.
 
 ## Abstract of the paper
 
@@ -27,9 +29,9 @@ We study the pressure of a continuous map of a compact metric space with finite 
 
 ## What is computed here
 
-The paper treats the topological pressure P(φ) as a convex function of the potential φ. By the variational principle it is the Legendre-Fenchel transform of the negative entropy; equilibrium states are its tangent functionals, and phase transitions are the points where it is not differentiable. The programs compute the examples of the paper:
+The paper treats the topological pressure $`P(\varphi)`$ as a convex function of the potential $`\varphi`$. By the variational principle it is the Legendre-Fenchel transform of the negative entropy; equilibrium states are its tangent functionals, and phase transitions are the points where it is not differentiable. The programs compute the examples of the paper:
 
-- the pressure, the mean, the asymptotic variance and the entropy spectrum for the potentials t·1_[0] on the golden mean shift, in closed form;
+- the pressure, the mean, the asymptotic variance and the entropy spectrum for the potentials $`t\cdot 1_{[0]}`$ on the golden mean shift, in closed form;
 - phase transitions: two and three coexisting phases, the limit of zero temperature, a map with a neutral fixed point, and renewal shifts with countably many states;
 - the remainder of the linear approximation of the pressure, which is a relative entropy;
 - the estimation of a potential from one orbit: exact error probabilities, best tests between two potentials, and posterior densities;
@@ -39,47 +41,45 @@ The paper treats the topological pressure P(φ) as a convex function of the pote
 
 <p align="center"><img src="figures/duality.png" width="900" alt="Pressure and entropy of the golden mean shift as conjugate convex functions"></p>
 
-**Figure 1.** Duality between pressure and entropy for the golden mean shift, ψ = 1_[0]. (a) The pressure P(tψ), its tangent at t = 0 and its asymptotes. (b) The largest entropy H(a) of an invariant measure with ∫ψ dμ = a. (c) The function P(tψ) - ta - H(a) is never negative, and it vanishes exactly on the curve a = a(t) of the equilibrium states.
+**Figure 1.** Duality between pressure and entropy for the golden mean shift, $`\psi = 1_{[0]}`$. (a) The pressure $`P(t\psi)`$, its tangent at $`t = 0`$ and its asymptotes. (b) The largest entropy $`H(a)`$ of an invariant measure with $`\int \psi\,d\mu = a`$. (c) The function $`P(t\psi) - ta - H(a)`$ is never negative, and it vanishes exactly on the curve $`a = a(t)`$ of the equilibrium states.
 
 <p align="center"><img src="figures/golden_mean.png" width="900" alt="Pressure, mean and asymptotic variance for the potentials t 1_[0]"></p>
 
-**Figure 2.** The potentials t·1_[0] on the golden mean shift. (a) The pressure is the sum of the integral and of the entropy. (b) The mean a(t), the first derivative of the pressure, increases from 1/2 to 1. (c) The asymptotic variance, the second derivative, is largest at t = log 2, where it is 1/(6√3) = 0.0962.
+**Figure 2.** The potentials $`t\cdot 1_{[0]}`$ on the golden mean shift. (a) The pressure is the sum of the integral and of the entropy. (b) The mean $`a(t)`$, the first derivative of the pressure, increases from 1/2 to 1. (c) The asymptotic variance, the second derivative, is largest at $`t = \log\,2`$, where it is $`1/(6\sqrt{3}) = 0.0962`$.
 
 <p align="center"><img src="figures/first_order_transition.png" width="900" alt="A pressure function with a corner and the entropy function with an affine piece"></p>
 
-**Figure 3.** A first-order phase transition: two disjoint copies of the full shift on two symbols. (a) The pressure log(1 + e^t) + max(t, 0) has a corner at t = 0 with the two supporting lines of slopes 1/2 and 3/2. (b) The corner corresponds to an interval on which the entropy function is affine; its points are the averages of all equilibrium states at t = 0.
+**Figure 3.** A first-order phase transition: two disjoint copies of the full shift on two symbols. (a) The pressure $`\log(1 + e^{t}) + \max(t, 0)`$ has a corner at $`t = 0`$ with the two supporting lines of slopes 1/2 and 3/2. (b) The corner corresponds to an interval on which the entropy function is affine; its points are the averages of all equilibrium states at $`t = 0`$.
 
-<p align="center"><img src="figures/three_phases.png" width="900" alt="Coexistence of three phases, the pressure as three planes, and the set of equilibrium states"></p>
-
-**Figure 4.** Three phases. (a) The plane of the parameters (t₁, t₂): one equilibrium state in each open sector, two ergodic ones on each ray, three at the origin. (b) The graph of the pressure log 2 + max(t₁, t₂, 0) above this plane. (c) The set of all equilibrium states at the origin is a triangle.
+*Figure 4 stands at the top of this page.*
 
 <p align="center"><img src="figures/zero_temperature.png" width="900" alt="The equilibrium state moves to the side of a triangle when the temperature tends to zero"></p>
 
-**Figure 5.** The limit β → ∞ for the function φ on the full shift on three symbols that is 1 on the symbols 0 and 1 and 0 on the symbol 2. (a) The free energy defect of the Bernoulli measures, which are the points of a triangle; it vanishes only at the equilibrium state. (b) Pressure and entropy tend to log 2, the residual entropy. (c) The measures of the three symbols.
+**Figure 5.** The limit $`\beta \to \infty`$ for the function $`\varphi`$ on the full shift on three symbols that is 1 on the symbols 0 and 1 and 0 on the symbol 2. (a) The free energy defect of the Bernoulli measures, which are the points of a triangle; it vanishes only at the equilibrium state. (b) Pressure and entropy tend to $`\log\,2`$, the residual entropy. (c) The measures of the three symbols.
 
 <p align="center"><img src="figures/neutral_fixed_point.png" width="900" alt="A map with a neutral fixed point, one of its orbits, and the pressure of two renewal shifts"></p>
 
-**Figure 6.** Transitions caused by a neutral fixed point. (a) The Manneville-Pomeau map with exponent 0.7 and 24 steps of an orbit. (b) The orbit returns to long stays near 0. (c) The pressure of φ + t·1_[0] for two renewal shifts: with f_n = n⁻³/ζ(3) it has a corner at t = 0, where the slope jumps from 0 to ζ(3)/ζ(2) = 0.7307...; with f_n = n⁻²/ζ(2) it is differentiable but not analytic.
+**Figure 6.** Transitions caused by a neutral fixed point. (a) The Manneville-Pomeau map with exponent 0.7 and 24 steps of an orbit. (b) The orbit returns to long stays near 0. (c) The pressure of $`\varphi + t\cdot 1_{[0]}`$ for two renewal shifts: with $`f_{n} = n^{-3}/\zeta(3)`$ it has a corner at $`t = 0`$, where the slope jumps from 0 to $`\zeta(3)/\zeta(2) = 0.7307\dots`$; with $`f_{n} = n^{-2}/\zeta(2)`$ it is differentiable but not analytic.
 
 <p align="center"><img src="figures/remainder.png" width="900" alt="Remainder of the linear approximation of the pressure on logarithmic scales"></p>
 
-**Figure 7.** The remainder P(φ + sψ) - P(φ) - s∫ψ dμ divided by s², in three examples. For small s it tends to one half of the asymptotic variance (3.69, 0.105 and 0.0447), for large s it decreases like 1/s.
+**Figure 7.** The remainder $`P(\varphi + s\psi) - P(\varphi) - s\int \psi\,d\mu`$ divided by $`s^{2}`$, in three examples. For small $`s`$ it tends to one half of the asymptotic variance (3.69, 0.105 and 0.0447), for large $`s`$ it decreases like $`1/s`$.
 
 <p align="center"><img src="figures/estimation.png" width="900" alt="Tests between two potentials and posterior densities of the parameter"></p>
 
-**Figure 8.** Estimation of the parameter t of the potentials t·1_[0] from one orbit. (a) Relative entropies per unit time; the curves meet at t = 0.5025. (b) The exponent of the smallest error probability after n observations decreases to 0.01188. (c), (d) The posterior density of t after n observations with the frequency φ/√5 of the symbol 0, and the normal densities with variance 5√5/n.
+**Figure 8.** Estimation of the parameter $`t`$ of the potentials $`t\cdot 1_{[0]}`$ from one orbit. (a) Relative entropies per unit time; the curves meet at $`t = 0.5025`$. (b) The exponent of the smallest error probability after $`n`$ observations decreases to 0.01188. (c), (d) The posterior density of $`t`$ after $`n`$ observations with the frequency $`\varphi/\sqrt{5}`$ of the symbol 0, and the normal densities with variance $`5\sqrt{5}/n`$.
 
 <p align="center"><img src="figures/risk_sensitive_costs.png" width="900" alt="Risk-sensitive costs of two maintenance regimes"></p>
 
-**Figure 9.** Risk-sensitive control (Example 10.6): a machine with or without maintenance. (a) The average costs as functions of the aversion γ to risk, for a maintenance that costs 0.35. The mean cost (γ = 0) is smaller without maintenance, but for γ > 0.130 maintenance is better. (b) The difference of the two costs for every cost of the maintenance.
+**Figure 9.** Risk-sensitive control (Example 10.6): a machine with or without maintenance. (a) The average costs as functions of the aversion $`\gamma`$ to risk, for a maintenance that costs 0.35. The mean cost $`(\gamma = 0)`$ is smaller without maintenance, but for $`\gamma > 0.130`$ maintenance is better. (b) The difference of the two costs for every cost of the maintenance.
 
 ## Tables
 
 The program `check_tables.py` compares 55 numbers that are printed in the paper with the values computed here; all agree (`data/printed_and_computed.csv`).
 
-The golden mean shift with the potentials t·1_[0] (Table 1 of the paper):
+The golden mean shift with the potentials $`t\cdot 1_{[0]}`$ (Table 1 of the paper):
 
-| t | pressure | mean a(t) | asymptotic variance | entropy |
+| $`t`$ | pressure | mean $`a(t)`$ | asymptotic variance | entropy |
 |---:|---:|---:|---:|---:|
 | -2 | -0.8171 | 0.5905 | 0.0437 | 0.3638 |
 | -1 | -0.2012 | 0.6451 | 0.0664 | 0.4439 |
@@ -87,47 +87,49 @@ The golden mean shift with the potentials t·1_[0] (Table 1 of the paper):
 | 1 | 1.2516 | 0.8180 | 0.0947 | 0.4335 |
 | 2 | 2.1140 | 0.9027 | 0.0707 | 0.3085 |
 
-Estimation of the parameter t = 0 from n symbols: the probability that the error is at least τ (Table 3):
+Estimation of the parameter $`t = 0`$ from $`n`$ symbols: the probability that the error is at least $`\tau`$ (Table 3):
 
-| τ | n | exact probability | bound (68) | normal approximation |
+| $`\tau`$ | $`n`$ | exact probability | bound (68) | normal approximation |
 |---:|---:|---:|---:|---:|
 | 0.5 | 100 | 0.142 | 0.764 | 0.135 |
-| 0.5 | 1000 | 3.4 · 10⁻⁶ | 4.7 · 10⁻⁵ | 2.3 · 10⁻⁶ |
-| 0.5 | 10000 | 4.7 · 10⁻⁴⁷ | 1.7 · 10⁻⁴⁵ | 1.5 · 10⁻⁵⁰ |
+| 0.5 | 1000 | $`3.4 \cdot 10^{-6}`$ | $`4.7 \cdot 10^{-5}`$ | $`2.3 \cdot 10^{-6}`$ |
+| 0.5 | 10000 | $`4.7 \cdot 10^{-47}`$ | $`1.7 \cdot 10^{-45}`$ | $`1.5 \cdot 10^{-50}`$ |
 | 0.25 | 1000 | 0.0174 | 0.133 | 0.0181 |
-| 0.25 | 10000 | 1.3 · 10⁻¹³ | 2.5 · 10⁻¹² | 7.6 · 10⁻¹⁴ |
+| 0.25 | 10000 | $`1.3 \cdot 10^{-13}`$ | $`2.5 \cdot 10^{-12}`$ | $`7.6 \cdot 10^{-14}`$ |
 
-The coefficient of s² in the remainder P(φ + sψ) - P(φ) - s∫ψ dμ as s → 0 (from Table 2):
+The coefficient of $`s^{2}`$ in the remainder $`P(\varphi + s\psi) - P(\varphi) - s\int \psi\,d\mu`$ as $`s \to 0`$ (from Table 2):
 
-| | golden mean shift | Bernoulli, p = 0.7 | Ising, β = 1 |
+|  | golden mean shift | Bernoulli, $`p = 0.7`$ | Ising, $`\beta = 1`$ |
 |---|---:|---:|---:|
-| upper bound, one eighth of the square of the oscillation of u | 0.0655 | 0.125 | 8.80 |
+| upper bound, one eighth of the square of the oscillation of $`u`$ | 0.0655 | 0.125 | 8.80 |
 | exact value, one half of the asymptotic variance | 0.0447 | 0.105 | 3.69 |
 
 ## Contents
 
 | File | Contents |
-|---|---|
-| [`paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf`](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | The paper, version of January 2027, 106 pages |
+|:---|:---|
+| **[The paper (PDF)](paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf)** | Version of January 2027, 106 pages |
 | [`paper/figures/`](paper/figures/) | The 14 figures and the 3 tables of the paper as pictures |
 | [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
 | [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
-| `pressure.py` | All computations: closed formulas for the golden mean shift, phase transitions, exact error probabilities, posterior densities, risk-sensitive costs |
-| `make_data.py` | Writes the tables of `data/` |
-| `figures.py` | Draws the figures of `figures/` |
-| `plotstyle.py` | Colours and letters of the figures |
-| `check_tables.py` | Compares the numbers printed in the paper with the computed values |
-| `data/golden_mean_pressure.csv` | Pressure, mean, asymptotic variance and entropy for -6 ≤ t ≤ 6 |
-| `data/golden_mean_entropy_spectrum.csv` | The function H(a) |
-| `data/two_copies_pressure.csv` | Pressure with a corner (two phases) |
-| `data/zero_temperature.csv` | Pressure, entropy and measures for 0 ≤ β ≤ 8 |
-| `data/renewal_pressure.csv` | Pressure of two renewal shifts |
-| `data/remainder.csv` | Remainder divided by s², three examples |
-| `data/estimation_errors.csv` | Exact error probabilities, bounds and normal approximations |
-| `data/test_exponents.csv` | Exponents of the best tests, n = 50, ..., 12800 |
-| `data/posterior_density.csv` | Posterior densities for 61 values of n between 25 and 1600 |
-| `data/risk_sensitive_costs.csv` | Average costs with and without maintenance |
-| `data/printed_and_computed.csv` | The printed numbers beside the computed ones |
+| **Programs** |  |
+| [`pressure.py`](pressure.py) | All computations: closed formulas for the golden mean shift, phase transitions, exact error probabilities, posterior densities, risk-sensitive costs |
+| [`make_data.py`](make_data.py) | Writes the tables of `data/` |
+| [`figures.py`](figures.py) | Draws the figures of `figures/` |
+| [`plotstyle.py`](plotstyle.py) | Colours and letters of the figures |
+| [`check_tables.py`](check_tables.py) | Compares the numbers printed in the paper with the computed values |
+| **Data**, in the folder [`data/`](data/) |  |
+| [`golden_mean_pressure.csv`](data/golden_mean_pressure.csv) | Pressure, mean, asymptotic variance and entropy for $`-6 \le t \le 6`$ |
+| [`golden_mean_entropy_spectrum.csv`](data/golden_mean_entropy_spectrum.csv) | The function $`H(a)`$ |
+| [`two_copies_pressure.csv`](data/two_copies_pressure.csv) | Pressure with a corner (two phases) |
+| [`zero_temperature.csv`](data/zero_temperature.csv) | Pressure, entropy and measures for $`0 \le \beta \le 8`$ |
+| [`renewal_pressure.csv`](data/renewal_pressure.csv) | Pressure of two renewal shifts |
+| [`remainder.csv`](data/remainder.csv) | Remainder divided by $`s^{2}`$, three examples |
+| [`estimation_errors.csv`](data/estimation_errors.csv) | Exact error probabilities, bounds and normal approximations |
+| [`test_exponents.csv`](data/test_exponents.csv) | Exponents of the best tests, $`n = 50, \dots , 12800`$ |
+| [`posterior_density.csv`](data/posterior_density.csv) | Posterior densities for 61 values of $`n`$ between 25 and 1600 |
+| [`risk_sensitive_costs.csv`](data/risk_sensitive_costs.csv) | Average costs with and without maintenance |
+| [`printed_and_computed.csv`](data/printed_and_computed.csv) | The printed numbers beside the computed ones |
 
 ## How to repeat the computations
 
@@ -155,9 +157,12 @@ python check_tables.py        # compares with the tables of the paper
 ```bibtex
 @misc{Thiam2026PartII,
   author = {Abdoulaye Thiam},
-  title  = {The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems},
+  title  = {The Convex-Analytic Structure of Topological Pressure, Variational Principles,
+            Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of
+            Dynamical Systems},
   year   = {2026},
-  note   = {Part II of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  note   = {Part II of a six-part series on the thermodynamic formalism of hyperbolic
+            dynamical systems. Preprint, version of January 2027},
   doi    = {10.48550/arXiv.2604.17531},
   eprint = {2604.17531},
   archivePrefix = {arXiv}
